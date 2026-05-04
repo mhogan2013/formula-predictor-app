@@ -1,0 +1,5 @@
+node_modules/
+formula.db
+formula.db-shm
+formula.db-wal
+.env
